@@ -29,27 +29,31 @@ function About() {
             ref={ref}
           >
             <p className="">
-              I build modern, responsive web applications using React, React
-              Router, Redux, Tailwind CSS, and Supabase—focusing on performance,
-              usability, and clean design. My goal is not just to make things
-              work, but to make them feel smooth and intuitive.
+              I build modern, responsive, and user-friendly web and mobile
+              applications using React, React Native, Next.js, TypeScript,
+              JavaScript, Redux, Tailwind CSS, Supabase, Node.js, Express.js,
+              and Prisma, with a strong focus on performance, usability, and
+              maintainable code. My goal is not just to make things work, but to
+              make them feel smooth and intuitive.
             </p>
             <p>
-              I’ve worked on a variety of projects, from interactive quiz apps
-              and dictionary tools to full UI experiences like a space tourism
-              website and a task management platform. I’ve also built functional
-              applications like a dessert ordering app, a car wash service site,
-              and a legal services website for a law firm—combining practical
-              features with user-friendly interfaces.
+              I’ve worked on different projects, including Samfos Engineering, a
+              business website with e-commerce functionality, TaskFlow, a mobile
+              task management application, a car wash service site and Lumina
+              Law Firm, a legal services website. Through these projects, I’ve
+              gained experience building interactive interfaces, integrating
+              APIs, implementing backend functionality, managing application
+              data, and creating practical solutions to real-world problems.
             </p>
             <p>
               {" "}
-              I enjoy adding subtle animations and thoughtful UI details to make
-              applications more engaging without sacrificing performance. Every
-              project is an opportunity to improve how users interact with the
-              web—making things faster, clearer, and less boring. When I’m not
-              coding, I’m usually playing console games—either trying to beat a
-              tough boss or just enjoying the experience.
+              I enjoy solving problems, exploring new technologies, and adding
+              thoughtful UI details that make applications more engaging without
+              compromising performance. For me, development goes beyond making
+              things work; it’s about creating reliable, intuitive, and
+              meaningful digital experiences across web and mobile platforms.
+              When I’m not coding, I’m usually playing console games, either
+              trying to beat a tough boss or simply enjoying the experience.
             </p>
           </div>
           <div>

@@ -80,7 +80,7 @@ function ProjectList({ pj, index }) {
             </p>
           )}
         </div>
-        <ul className="flex gap-5">
+        <ul className="flex flex-wrap gap-5">
           {techStack?.map((tools) => (
             <TechStack tools={tools} />
           ))}

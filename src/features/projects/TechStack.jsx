@@ -1,6 +1,13 @@
 import { SiTailwindcss, SiRedux, SiJavascript, SiHtml5 } from "react-icons/si";
-import { FaReact, FaRoute, FaCss3Alt } from "react-icons/fa";
-import { SiNextdotjs } from "react-icons/si";
+import { FaReact, FaRoute, FaCss3Alt, FaCreditCard } from "react-icons/fa";
+import {
+  SiExpress,
+  SiTypescript,
+  SiNodedotjs,
+  // SiPaystack,
+  SiPrisma,
+  SiNextdotjs,
+} from "react-icons/si";
 
 function TechStack({ tools }) {
   const { icon } = tools;
@@ -23,7 +30,17 @@ function TechStack({ tools }) {
     );
   if (icon === "nextjs")
     return <SiNextdotjs className="text-[#FFFFFF] text-2xl laptop:text-4xl" />;
-  return <li className="flex gap-10 flex-row w-[400px] ">{icon}</li>;
+  if (icon === "express.js")
+    return <SiExpress className="text-[#FFFFFF] text-2xl laptop:text-4xl" />;
+  if (icon === "typescript")
+    return <SiTypescript className="text-[#FFFFFF] text-2xl laptop:text-4xl" />;
+  if (icon === "node.js")
+    return <SiNodedotjs className="text-[#FFFFFF] text-2xl laptop:text-4xl" />;
+  // if (icon === "paystack")
+  //   return <FaCreditCard className="text-[#FFFFFF] text-2xl laptop:text-4xl" />;
+  if (icon === "prisma")
+    return <SiPrisma className="text-[#FFFFFF] text-2xl laptop:text-4xl" />;
+  return <li className="flex gap-10 flex-row w-[400px] text-xs ">{icon}</li>;
 }
 
 export default TechStack;

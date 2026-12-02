@@ -10,8 +10,12 @@ const tools = [
     name: "React",
   },
   {
-    img: "/Tool/redux.svg",
-    name: "Redux",
+    img: "/Tool/nodejs.svg",
+    name: "Node.js",
+  },
+  {
+    img: "/Tool/prisma.svg",
+    name: "Prisma",
   },
   {
     img: "/Tool/supabase.svg",
@@ -41,7 +45,7 @@ function Tool() {
   return (
     <div
       ref={ref}
-      className={` bg-stone-900/50 rounded-4xl w-auto h-auto shadow-xl p-10 flex flex-row flex-wrap gap-20 laptop:w-[400px] `}
+      className={` bg-stone-900/50 rounded-4xl w-full h-auto shadow-xl p-10 grid grid-cols-2 tablet:grid-cols-3 gap-10 laptop:w-[700px] `}
     >
       {tools.map((tool, index) => (
         <div
@@ -56,7 +60,7 @@ function Tool() {
             src={tool.img}
             className="w-[30px] h-[30px] laptop:w-[50px] laptop:h-[50px]"
           />
-          <p className="w-[30px] laptop:w-[50px] text-sm laptop:text-[15px]">
+          <p className="w-[30px] laptop:w-[50px] text-xs laptop:text-[15px]">
             {tool.name}
           </p>
         </div>
